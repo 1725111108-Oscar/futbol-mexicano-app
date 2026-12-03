@@ -1,0 +1,34 @@
+cat > src/index.html << 'EOF'
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liga MX - Partidos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>⚽ Liga MX - Partidos</h1>
+        <p>Temporada 2026</p>
+    </header>
+    <main>
+        <section id="partidos">
+            <h2>Próximos Partidos</h2>
+            <div id="lista-partidos">Cargando partidos...</div>
+        </section>
+        <section id="chatbot">
+            <h2>💬 Asistente Liga MX</h2>
+            <div id="chat-messages">
+                <div class="mensaje bot">¡Hola! Soy tu asistente de la Liga MX. Pregúntame sobre partidos, equipos o la tabla de posiciones.</div>
+            </div>
+            <div id="chat-input">
+                <input type="text" id="mensaje" placeholder="¿Cuándo juega el América?" />
+                <button onclick="enviarMensaje()">Enviar</button>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
+EOF
